@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IPTV Control Board - Admin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-900 text-gray-100 font-sans flex">
+
+    <aside class="w-64 bg-gray-800 min-h-screen border-r border-gray-700 flex flex-col justify-between">
+        <div class="p-6">
+            <div class="flex items-center space-x-2 mb-8">
+                <i class="fa-solid fa-gauge-high text-red-500 text-2xl"></i>
+                <span class="text-lg font-bold tracking-wider">BDIPTV <span class="text-xs text-gray-400 font-normal">Admin</span></span>
+            </div>
+            <nav class="space-y-2">
+                <a href="#" class="flex items-center space-x-3 bg-gray-900 text-white px-4 py-2.5 rounded transition"><i class="fa-solid fa-chart-pie w-5"></i><span>Dashboard</span></a>
+                <a href="#" class="flex items-center space-x-3 text-gray-400 hover:bg-gray-700/50 hover:text-white px-4 py-2.5 rounded transition"><i class="fa-solid fa-users w-5"></i><span>Manage Users</span></a>
+                <a href="#" class="flex items-center space-x-3 text-gray-400 hover:bg-gray-700/50 hover:text-white px-4 py-2.5 rounded transition"><i class="fa-solid fa-receipt w-5"></i><span>Purchase History</span></a>
+                <a href="#" class="flex items-center space-x-3 text-gray-400 hover:bg-gray-700/50 hover:text-white px-4 py-2.5 rounded transition"><i class="fa-solid fa-rectangle-ad w-5"></i><span>Monetag Settings</span></a>
+            </nav>
+        </div>
+        <div class="p-4 border-t border-gray-700">
+            <a href="index.html" class="flex items-center space-x-2 text-sm text-red-400 hover:text-red-300"><i class="fa-solid fa-right-from-bracket"></i><span>View Frontend Website</span></a>
+        </div>
+    </aside>
+
+    <main class="flex-1 p-8 overflow-y-auto">
+        
+        <header class="flex justify-between items-center mb-8">
+            <div>
+                <h1 class="text-2xl font-bold">System Status Dashboard</h1>
+                <p class="text-sm text-gray-400">Merchant Reference: <span class="font-mono text-yellow-500">+8801340684000</span></p>
+            </div>
+            <div class="flex items-center space-x-3">
+                <span class="bg-green-500/20 text-green-400 text-xs font-bold px-3 py-1 rounded-full flex items-center gap-1.5">
+                    <span class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></span> Systems Operational
+                </span>
+            </div>
+        </header>
+
+        <section class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+            <div class="bg-gray-800 p-5 rounded-xl border border-gray-700">
+                <div class="text-xs font-bold text-gray-400 uppercase">Active Streams Users</div>
+                <div class="text-3xl font-extrabold mt-1">1,420</div>
+            </div>
+            <div class="bg-gray-800 p-5 rounded-xl border border-gray-700">
+                <div class="text-xs font-bold text-gray-400 uppercase">Pending Gateway Checks</div>
+                <div class="text-3xl font-extrabold mt-1 text-yellow-500">12</div>
+            </div>
+            <div class="bg-gray-800 p-5 rounded-xl border border-gray-700">
+                <div class="text-xs font-bold text-gray-400 uppercase">Monetag CPM Revenue Estimations</div>
+                <div class="text-3xl font-extrabold mt-1 text-green-500">৳ 4,520</div>
+            </div>
+        </section>
+
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+            
+            <div class="lg:col-span-2 bg-gray-800 rounded-xl border border-gray-700 p-6">
+                <h3 class="text-lg font-bold mb-4">Manual Purchase & Ticket Validations</h3>
+                
+                <div class="overflow-x-auto">
+                    <table class="w-full text-left text-sm text-gray-300">
+                        <thead class="bg-gray-900 text-gray-400 uppercase text-xs">
+                            <tr>
+                                <th class="p-3">User/Phone</th>
+                                <th class="p-3">Method</th>
+                                <th class="p-3 font-mono">TrxID Reference</th>
+                                <th class="p-3">Channel Request</th>
+                                <th class="p-3 text-center">Operations / Status Adjustments</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-gray-700">
+                            <tr class="hover:bg-gray-750">
+                                <td class="p-3">01799887766</td>
+                                <td class="p-3 text-pink-500 font-bold">bKash</td>
+                                <td class="p-3 font-mono text-yellow-400">BKX88392K1</td>
+                                <td class="p-3">Somoy TV Premium</td>
+                                <td class="p-3 flex justify-center space-x-1.5">
+                                    <button onclick="alert('Transaction verified! Channel opened.')" class="bg-green-600 hover:bg-green-700 text-white text-[11px] px-2 py-1 rounded font-medium">Confirm</button>
+                                    <button class="bg-blue-600 hover:bg-blue-700 text-white text-[11px] px-2 py-1 rounded font-medium">Active</button>
+                                    <button class="bg-gray-600 hover:bg-gray-700 text-white text-[11px] px-2 py-1 rounded font-medium">In-Active</button>
+                                </td>
+                            </tr>
+                            <tr class="hover:bg-gray-750">
+                                <td class="p-3">01511223344</td>
+                                <td class="p-3 text-orange-500 font-bold">Nagad</td>
+                                <td class="p-3 font-mono text-yellow-400">NGD11294A0</td>
+                                <td class="p-3">Sony Sports Ten 1</td>
+                                <td class="p-3 flex justify-center space-x-1.5">
+                                    <button onclick="alert('Transaction verified! Channel opened.')" class="bg-green-600 hover:bg-green-700 text-white text-[11px] px-2 py-1 rounded font-medium">Confirm</button>
+                                    <button class="bg-blue-600 hover:bg-blue-700 text-white text-[11px] px-2 py-1 rounded font-medium">Active</button>
+                                    <button class="bg-gray-600 hover:bg-gray-700 text-white text-[11px] px-2 py-1 rounded font-medium">In-Active</button>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="bg-gray-800 rounded-xl border border-gray-700 p-6">
+                <h3 class="text-lg font-bold mb-2"><i class="fa-solid fa-rectangle-ad text-yellow-500 mr-2"></i>Monetag Network Settings</h3>
+                <p class="text-xs text-gray-400 mb-4">Paste code components directly inside your platform's operational placeholders.</p>
+                
+                <form class="space-y-4" onsubmit="event.preventDefault(); alert('Monetag Ad configurations saved!');">
+                    <div>
+                        <label class="block text-xs uppercase font-bold text-gray-400 mb-1">Global Script Tag (Head/Body Intercepts)</label>
+                        <textarea rows="4" placeholder="<script src='https://alwingulla.com/zone/...'></script>" class="w-full bg-gray-900 border border-gray-700 font-mono text-xs text-green-400 rounded p-2 focus:outline-none focus:border-red-500"></textarea>
+                    </div>
+                    
+                    <div>
+                        <label class="block text-xs uppercase font-bold text-gray-400 mb-1">Standard Native/Banner Block Markup</label>
+                        <textarea rows="3" placeholder="<div id='container-xxxx'></div>" class="w-full bg-gray-900 border border-gray-700 font-mono text-xs text-green-400 rounded p-2 focus:outline-none focus:border-red-500"></textarea>
+                    </div>
+
+                    <div class="flex items-center justify-between bg-gray-900 p-3 rounded border border-gray-700">
+                        <span class="text-sm font-medium">Force Interstitial Ads</span>
+                        <input type="checkbox" class="w-4 h-4 accent-red-600 cursor-pointer" checked>
+                    </div>
+
+                    <button type="submit" class="w-full bg-red-600 hover:bg-red-700 py-2 rounded text-sm font-bold transition">
+                        Update Monetag Injection Points
+                    </button>
+                </form>
+            </div>
+
+        </div>
+    </main>
+
+</body>
+</html>
